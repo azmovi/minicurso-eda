@@ -186,6 +186,9 @@ _footer: Antonio Cicero Azevedo
   - Request Based
   - Event Based
 
+- Link para o repositório
+  - https://github.com/azmovi/minicurso-eda
+
 ---
 
 # Vamos analisar um teste prático com isso
@@ -210,9 +213,9 @@ _footer: Antonio Cicero Azevedo
 
 # Os principais brokers
 
-| Broker    | Prós                                 | Contras                           |
-| --------- | ------------------------------------ | --------------------------------- |
-| **Redis** | Simples de usar, multifunções        | Mensageria não é o foco principal |
+| Broker    | Prós                          | Contras                           |
+| --------- | ----------------------------- | --------------------------------- |
+| **Redis** | Simples de usar, multifunções | Mensageria não é o foco principal |
 
 ---
 
@@ -310,24 +313,24 @@ _footer: Antonio Cicero Azevedo
 
 # Tipos de exchange
 
-| Tipo        | Como roteia                                                 |
-| ----------- | ----------------------------------------------------------- |
-| **direct**  | Match **exato** entre routing key e binding key             |
-| **fanout**  | Envia a mensagem para **todas** as filas                    |
-| **topic**   | Match **parcial** entre a routing key e binding key         |
+| Tipo        | Como roteia                                                   |
+| ----------- | ------------------------------------------------------------- |
+| **direct**  | Match **exato** entre routing key e binding key               |
+| **fanout**  | Envia a mensagem para **todas** as filas                      |
+| **topic**   | Match **parcial** entre a routing key e binding key           |
 | **headers** | Match pelos **metadados** da mensagem (direct com esteroides) |
 
 ---
 
 # Tipos de exchange
 
-| Tipo        | Como roteia                                                 |
-| ----------- | ----------------------------------------------------------- |
-| **direct**  | Match **exato** entre routing key e binding key             |
-| **fanout**  | Envia a mensagem para **todas** as filas                    |
-| **topic**   | Match **parcial** entre a routing key e binding key         |
+| Tipo        | Como roteia                                                   |
+| ----------- | ------------------------------------------------------------- |
+| **direct**  | Match **exato** entre routing key e binding key               |
+| **fanout**  | Envia a mensagem para **todas** as filas                      |
+| **topic**   | Match **parcial** entre a routing key e binding key           |
 | **headers** | Match pelos **metadados** da mensagem (direct com esteroides) |
-| **default** | Igual a direct com a queue == routing key                   |
+| **default** | Igual a direct com a queue == routing key                     |
 
 > Exclusiva do RabbitMQ e não do protocolo
 
